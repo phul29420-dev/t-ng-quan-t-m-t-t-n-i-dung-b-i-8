@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cấu trúc của tế bào nhân thực — Sơ đồ tư duy</title>
+  <style>
+    :root{
+      --bg:#f3f7fb;
+      --card:#ffffff;
+      --muted:#3b4652;
+      --muted-2:#596873;
+      --accent:#0f62fe;
+      --accent-2:#0b86ff;
+      --glass: rgba(255,255,255,0.7);
+      --shadow: 0 8px 24px rgba(15,23,42,0.08);
+      --radius:14px;
+    }
+
+    /* Reset & base */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:linear-gradient(180deg,var(--bg),#eef6ff);color:var(--muted);margin:0;padding:28px}
+
+    .container{max-width:1200px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(11,85,238,0.18)}
+    h1{font-size:20px;margin:0;color:#07203a}
+    p.lead{margin:0;color:var(--muted-2)}
+
+    /* layout */
+    .mind{display:grid;grid-template-columns:320px 1fr;gap:18px;align-items:start}
+    .nodes{display:flex;flex-direction:column;gap:14px}
+    .card{background:var(--card);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow);}
+    .card h2{margin:0 0 8px 0;font-size:16px;color:#07203a}
+
+    /* details styling */
+    details{border-radius:10px;padding:8px;background:linear-gradient(180deg,var(--glass),#ffffff);margin-bottom:8px}
+    details[open]{background:linear-gradient(180deg,#fff,#f8fbff)}
+    summary{cursor:pointer;list-style:none;outline:none;display:flex;align-items:center;justify-content:space-between;font-weight:700;color:#0b3a5a}
+    summary::marker{display:none}
+    summary .label{display:flex;gap:10px;align-items:center}
+    summary .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 2px 6px rgba(11,98,255,0.14)}
+    summary .chev{font-size:12px;color:var(--muted-2)}
+
+    ul{margin:8px 0 0 18px;padding:0}
+    li{margin:6px 0;line-height:1.45;color:var(--muted-2)}
+
+    /* center area */
+    .center{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px;text-align:center;border-radius:12px}
+    .center .title{font-size:18px;font-weight:800;color:#052236}
+    .center .subtitle{font-size:13px;color:var(--muted-2);margin-top:8px}
+
+    /* cards for bào quan */
+    .organelle{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .organelle > details{background:transparent;padding:6px}
+
+    /* responsive */
+    @media (max-width:980px){
+      .mind{grid-template-columns:1fr}
+      .organelle{grid-template-columns:1fr}
+    }
+
+    /* subtle interactions */
+    details:hover{transform:translateY(-3px);transition:transform .18s ease}
+    .card{transition:transform .18s ease,box-shadow .18s ease}
+    .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,23,42,0.09)}
+
+    footer{font-size:13px;color:#708096;margin-top:18px;text-align:right}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">CT</div>
+      <div>
+        <h1>Cấu trúc của tế bào nhân thực</h1>
+        <p class="lead">Sơ đồ tư duy dựa trên dữ liệu cung cấp — giữ nguyên nội dung và không thêm thông tin mới.</p>
+      </div>
+    </header>
+
+    <section class="mind">
+      <aside class="nodes">
+        <div class="card">
+          <h2>I. Màng sinh chất</h2>
+
+          <details>
+            <summary><span class="label"><span class="dot"></span><span>Cấu tạo</span></span><span class="chev">▼</span></summary>
+            <ul>
+              <li>Lớp kép phospholipid: đuôi kỵ nước quay vào nhau; đầu ưa nước hướng ra môi trường nước.</li>
+              <li>Protein: phân bố khảm — protein xuyên màng và protein bám màng (rìa màng).</li>
+              <li>Sterol (ví dụ cholesterol ở động vật) xen kẽ giữa phospholipid giúp tính lỏng của màng.</li>
+              <li>Glycoprotein và glycolipid: carbohydrate liên kết với protein/lipid.</li>
+            </ul>
+          </details>
+
+          <details>
+            <summary><span class="label"><span class="dot"></span><span>Vai trò</span></span><span class="chev">▼</span></summary>
+            <ul>
+              <li>Bao bọc, bảo vệ và ngăn cách nội bào với môi trường ngoài.</li>
+              <li>Kiểm soát vận chuyển: tính bán thấm chọn lọc.</li>
+              <li>Truyền thông tin: protein thụ thể tiếp nhận tín hiệu từ môi trường.</li>
+              <li>Nhận biết tế bào: glycoprotein làm dấu chuẩn đặc trưng.</li>
+            </ul>
+          </details>
+
+        </div>
+
+        <div class="card">
+          <h2>II. Cấu trúc ngoài màng sinh chất</h2>
+
+          <details>
+            <summary><span class="label"><span class="dot"></span><span>1. Chất nền ngoại bào</span></span><span class="chev">▼</span></summary>
+            <ul>
+              <li>Chỉ có ở tế bào động vật (không có ở tế bào thực vật).</li>
+              <li>Cấu tạo: chủ yếu protein như collagen, proteoglycan…</li>
+              <li>Vai trò: giúp tế bào liên kết và tham gia truyền thông tin.</li>
+            </ul>
+          </details>
+
+          <details>
+            <summary><span class="label"><span class="dot"></span><span>2. Thành tế bào</span></span><span class="chev">▼</span></summary>
+            <ul>
+              <li>Có ở tế bào thực vật và nấm, nằm ngoài màng sinh chất.</li>
+              <li>Cấu tạo (thực vật): chủ yếu cellulose; có hemicellulose, pectin; cầu sinh chất giữa các tế bào.</li>
+              <li>Vai trò: bảo vệ, tạo hình dạng và điều chỉnh nước vào tế bào.</li>
+            </ul>
+          </details>
+
+        </div>
+
+        <div class="card">
+          <h2>III. Nhân</h2>
+
+          <details>
+            <summary><span class="label"><span class="dot"></span><span>Cấu tạo</span></span><span class="chev">▼</span></summary>
+            <ul>
+              <li>Màng nhân: màng kép; màng ngoài nối với lưới nội chất; có lỗ lớn cho RNA, protein đi qua.</li>
+              <li>Chất nhân: chứa sợi nhiễm sắc, enzyme, RNA, nucleotide…</li>
+              <li>Nhân con (hạch nhân): hình cầu, nơi tổng hợp ribosome.</li>
+            </ul>
+          </details>
+
+          <details>
+            <summary><span class="label"><span class="dot"></span><span>Vai trò</span></span><span class="chev">▼</span></summary>
+            <ul>
+              <li>Trung tâm thông tin điều khiển hoạt động sống của tế bào.</li>
+            </ul>
+          </details>
+
+        </div>
+      </aside>
+
+      <main>
+        <div class="card center">
+          <div class="title">Tế bào chất &amp; các bào quan</div>
+          <div class="subtitle">Vùng giữa màng sinh chất và nhân — nơi diễn ra hầu hết hoạt động sống của tế bào</div>
+        </div>
+
+        <div class="card">
+          <h2>V. Tế bào chất — tổng quan</h2>
+          <details>
+            <summary><span class="label"><span class="dot"></span><span>Cấu tạo</span></span><span class="chev">▼</span></summary>
+            <ul>
+              <li>Bào tương (dịch keo), các bào quan và bộ khung tế bào.</li>
+              <li>Bào tương chứa nước, chất vô cơ và phân tử sinh học.</li>
+              <li>Bào quan có cấu trúc đặc trưng và chức năng riêng.</li>
+            </ul>
+          </details>
+
+          <details>
+            <summary><span class="label"><span class="dot"></span><span>Vai trò</span></span><span class="chev">▼</span></summary>
+            <ul>
+              <li>Là nơi diễn ra hầu hết hoạt động sống của tế bào.</li>
+            </ul>
+          </details>
+        </div>
+
+        <div class="card">
+          <h2>Các bào quan chính</h2>
+
+          <div class="organelle">
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>1. Ti thể</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Kích thước: khoảng 0.5–10 µm; số lượng tùy theo hoạt động tế bào.</li>
+                <li>Màng kép: màng trong tạo mào chứa enzyme chuỗi truyền electron; chất nền chứa enzyme, ribosome 70S, DNA vòng.</li>
+                <li>Vai trò: hô hấp tế bào, tạo phần lớn ATP.</li>
+              </ul>
+            </details>
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>2. Lục lạp</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Chỉ có ở tế bào thực vật và một số nguyên sinh vật; màng kép, hệ thylakoid, grana và stroma chứa enzyme, DNA vòng, ribosome 70S.</li>
+                <li>Vai trò: quang hợp — chuyển năng lượng ánh sáng thành năng lượng hóa học.</li>
+              </ul>
+            </details>
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>3. Lưới nội chất</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Liên kết với màng ngoài nhân; gồm lưới nội chất hạt (có ribosome) và trơn (ít/không có ribosome).</li>
+                <li>Vai trò: tổng hợp và vận chuyển protein, lipid; sản xuất màng.</li>
+              </ul>
+            </details>
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>4. Bộ máy Golgi</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Cấu tạo: các túi dẹt song song, phân cực (mặt nhập/mặt xuất).</li>
+                <li>Vai trò: sửa đổi, phân loại, đóng gói và vận chuyển sản phẩm từ lưới nội chất; tham gia tổng hợp một số polysaccharide và chất nền ngoại bào.</li>
+              </ul>
+            </details>
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>5. Lysosome</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Túi màng đơn chứa enzyme thủy phân protein, nucleic acid, carbohydrate, lipid.</li>
+                <li>Vai trò: tiêu hóa tế bào già, bào quan già, đại phân tử và vi sinh vật gây bệnh.</li>
+              </ul>
+            </details>
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>6. Không bào</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Thực vật: không bào trung tâm lớn, điều chỉnh nước và chứa dự trữ; Động vật: không bào nhỏ, tồn tại ngắn.</li>
+                <li>Cấu tạo: màng đơn chứa dịch lỏng.</li>
+              </ul>
+            </details>
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>7. Peroxisome</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Bào quan màng đơn, gần lưới nội chất; chứa enzyme phân giải chất độc, H2O2 và lipid.</li>
+                <li>Vai trò: phân giải chất độc và acid béo; enzyme chuyển H2O2 thành H2O và O2.</li>
+              </ul>
+            </details>
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>8. Ribosome</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Không có màng; gồm rRNA và protein; hai tiểu đơn vị lớn/nhỏ.</li>
+                <li>Kích thước: ribosome trong ti thể và lục lạp 70S; trong tế bào nhân thực là 80S.</li>
+                <li>Vai trò: tổng hợp protein.</li>
+              </ul>
+            </details>
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>9. Trung thể</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Chỉ ở tế bào động vật; không có màng; gồm hai trung tử vuông góc, cấu tạo từ bộ ba vi ống.</li>
+                <li>Vai trò: tham gia phân chia tế bào — tạo thoi vô sắc giúp nhiễm sắc thể di chuyển.</li>
+              </ul>
+            </details>
+
+            <details>
+              <summary><span class="label"><span class="dot"></span><span>10. Bộ khung tế bào</span></span><span class="chev">▼</span></summary>
+              <ul>
+                <li>Mạng lưới vi ống, sợi trung gian và vi sợi; cấu tạo từ protein.</li>
+                <li>Vai trò: giữ hình dạng tế bào, nâng đỡ, vận động, neo giữ bào quan và vận chuyển nội bào.</li>
+              </ul>
+            </details>
+
+          </div>
+
+        </div>
+
+      </main>
+    </section>
+
+    <footer>Sơ đồ giữ nguyên nội dung gốc — không thêm gì mới.</footer>
+  </div>
+</body>
+</html>
